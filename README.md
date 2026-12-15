@@ -9,34 +9,37 @@
 
 ## About me
 
-I'm a PGDM student at the Fortune Institute of International Business (FIIB), New Delhi, exploring the intersection of finance, business analytics, management and technology. I enjoy studying real businesses, understanding their financial performance and using data to support better decisions.
+I'm a PGDM student at FIIB, New Delhi, exploring how finance, business analytics and technology can support smarter business decisions.
 
-| Education | Leadership |
-| :--- | :--- |
-| PGDM · FIIB, New Delhi | Co-head · Finance Club, FIIB |
+**🎓 PGDM — Fortune Institute of International Business** &nbsp;·&nbsp; **🤝 Finance Club Co-head**
 
-## Selected work
+<p align="center">
+  <img src="assets/business-spotlight.svg" width="100%" alt="Animated Business Spotlight: Finance, Business Analytics and AI in Management">
+</p>
 
-| Project | Focus |
-| :--- | :--- |
-| [**Talent Auction — AI Hiring Simulation**](https://26-rahulsaxena.github.io/Talent-auctionn/) | AI-powered recruitment, strategic bidding and team building |
-| **Shiprocket** | Financial performance and cost structure analysis |
-| **Yatra Online Limited** | Business model and growth strategy |
-| **Maruti Suzuki India Limited** | Cost management and financial performance |
-| **Financial Health Analysis** | Financial statements, ratios and analytical dashboards |
+## Project gallery
 
-## My toolkit
+Real businesses. Practical questions. Learning through research.
+
+<p align="center">
+  <a href="https://26-rahulsaxena.github.io/Talent-auctionn/"><img src="assets/talent-auction-card.svg" width="100%" alt="Talent Auction — AI-powered hiring simulation. Explore the project."></a>
+  <img src="assets/academic-project-gallery.svg" width="100%" alt="Academic projects: Shiprocket financial analysis, Yatra Online growth strategy, Maruti Suzuki cost management, Financial Health Analysis dashboards.">
+</p>
+
+[Explore Talent Auction →](https://26-rahulsaxena.github.io/Talent-auctionn/)
+
+## Tools & learning
 
 <p>
-  <img alt="Microsoft Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
-  <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white">
-  <img alt="AI tools" src="https://img.shields.io/badge/AI%20Tools-132635?style=flat-square&logoColor=white">
+  <img alt="Microsoft Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+  <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
+  <img alt="AI tools" src="https://img.shields.io/badge/AI%20Tools-132635?style=for-the-badge&logoColor=white">
 </p>
 
 **Skills I'm developing:** Financial analysis · Business analytics · Data interpretation · Market research · Business strategy · AI tools and prompting · Critical thinking
 
-## Certifications
+## Certifications & continuous learning
 
 - [International Business and Finance](https://www.linkedin.com/learning/certificates/cba700e2e2edf3767c) — LinkedIn Learning
 - [Discovering Your Strengths](https://www.linkedin.com/learning/certificates/28e4c07845a814ec42a1f38b2c879d52f08608cfcbbfe4c9e5637fc13d55534b?u=139528497) — LinkedIn Learning
