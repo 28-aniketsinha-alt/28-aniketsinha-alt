@@ -1,72 +1,56 @@
-
 <p align="center">
-  <img src="Global Finance Growth Banner.png" width="100%" alt="Finance Banner">
+  <img src="assets/digital-ocean.svg" alt="Aniket Sinha — PGDM student at FIIB; Finance, Analytics, Management and AI" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://github.com/28-aniketsinha-alt">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.kaggle.com/aniket929">Kaggle</a>
+</p>
 
-# 👋 Hi, I'm Aniket Sinha
+## About me
 
-🎓 PGDM Student at FIIB, Delhi, India
+I'm a PGDM student at the Fortune Institute of International Business (FIIB), New Delhi, exploring the intersection of finance, business analytics, management and technology. I enjoy studying real businesses, understanding their financial performance and using data to support better decisions.
 
-📊 Interested in **Business Analytics, Finance.**
+| Education | Leadership |
+| :--- | :--- |
+| PGDM · FIIB, New Delhi | Co-head · Finance Club, FIIB |
 
-🚀 Exploring how data, AI, and business strategy can solve real-world business problems.
+## Selected work
 
-🌱 Currently learning and building practical skills in business analysis, financial analysis, and AI-powered projects.
+| Project | Focus |
+| :--- | :--- |
+| [**Talent Auction — AI Hiring Simulation**](https://26-rahulsaxena.github.io/Talent-auctionn/) | AI-powered recruitment, strategic bidding and team building |
+| **Shiprocket** | Financial performance and cost structure analysis |
+| **Yatra Online Limited** | Business model and growth strategy |
+| **Maruti Suzuki India Limited** | Cost management and financial performance |
+| **Financial Health Analysis** | Financial statements, ratios and analytical dashboards |
+
+## My toolkit
+
+<p>
+  <img alt="Microsoft Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+  <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white">
+  <img alt="AI tools" src="https://img.shields.io/badge/AI%20Tools-132635?style=flat-square&logoColor=white">
+</p>
+
+**Skills I'm developing:** Financial analysis · Business analytics · Data interpretation · Market research · Business strategy · AI tools and prompting · Critical thinking
+
+## Certifications
+
+- [International Business and Finance](https://www.linkedin.com/learning/certificates/cba700e2e2edf3767c) — LinkedIn Learning
+- [Discovering Your Strengths](https://www.linkedin.com/learning/certificates/28e4c07845a814ec42a1f38b2c879d52f08608cfcbbfe4c9e5637fc13d55534b?u=139528497) — LinkedIn Learning
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/28-aniketsinha-alt?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=28-aniketsinha-alt&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0c1b28&amp;title_color=61d7cb&amp;icon_color=61d7cb&amp;text_color=e9f5f6" alt="GitHub activity statistics"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/28-aniketsinha-alt?tab=repositories">Explore my repositories</a> · <a href="https://github.com/28-aniketsinha-alt">View contribution activity</a>
+</p>
 
 ---
 
-### 🎯 Areas of Interest
-
-- 📊 **Business Analytics:** Understanding data and using it to support business decisions.
-- 💰 **Finance:** Financial analysis, business performance, and financial decision-making.
-- 🤖 **AI for Business:** Exploring AI tools to improve business processes and productivity.
-
-### 💻 Projects
-
-🏆 **Talent Auction — AI Hiring Simulation**
-
-An AI-powered hiring simulation inspired by IPL auctions, where managers bid for candidates based on their skills and suitability for a business problem. The game helps demonstrate talent acquisition, strategic decision-making, and team building.
-
-🔗 [Explore the Project](https://26-rahulsaxena.github.io/Talent-auctionn/)
-
-## 📜 Certifications
-
-- [**International Business and Finance**](https://www.linkedin.com/learning/certificates/cba700e2e2edf3767c) — LinkedIn Learning
-- [**Discovering Your Strengths**](https://www.linkedin.com/learning/certificates/28e4c07845a814ec42a1f38b2c879d52f08608cfcbbfe4c9e5637fc13d55534b?u=139528497) — LinkedIn Learning
-
-### 🛠️ Skills I'm Developing
-
-- Business Analytics & Data Interpretation
-- Financial Analysis
-- Market Research
-- Business Strategy
-- AI Tools & Prompting
-- Problem-Solving & Critical Thinking
-
-### 🤝 Let's Connect
-
-I'm interested in learning from others, collaborating on business projects, and exploring new ideas at the intersection of business and technology.
-
-- 💻 GitHub: [28-aniketsinha-alt](https://github.com/28-aniketsinha-alt)
-
----
-
-⭐ *Learning by doing, building practical skills, and turning business ideas into solutions.*
-
-
-  
-<!--
-**28-aniketsinha-alt/28-aniketsinha-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><em>Curiosity → Analysis → Insight → Action</em></p>
