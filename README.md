@@ -28,26 +28,26 @@ Real businesses. Practical questions. Learning through research.
 
 [Explore Talent Auction →](https://26-rahulsaxena.github.io/Talent-auctionn/)
 
-## Tools & learning
+## My business toolkit
 
-<p>
-  <img alt="Microsoft Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
-  <img alt="AI tools" src="https://img.shields.io/badge/AI%20Tools-132635?style=for-the-badge&logoColor=white">
+<p align="center">
+  <img src="assets/business-toolkit.svg" width="100%" alt="Excel — spreadsheets; Power BI — data visualisation; Kaggle — data exploration; AI tools — business innovation">
 </p>
 
-**Skills I'm developing:** Financial analysis · Business analytics · Data interpretation · Market research · Business strategy · AI tools and prompting · Critical thinking
+**Currently developing:** Financial analysis · Business analytics · Data interpretation · Market research · Business strategy · AI tools and prompting · Critical thinking
 
-## Certifications & continuous learning
+## Certifications &amp; continuous learning
 
-- [International Business and Finance](https://www.linkedin.com/learning/certificates/cba700e2e2edf3767c) — LinkedIn Learning
-- [Discovering Your Strengths](https://www.linkedin.com/learning/certificates/28e4c07845a814ec42a1f38b2c879d52f08608cfcbbfe4c9e5637fc13d55534b?u=139528497) — LinkedIn Learning
+<p align="center">
+  <a href="https://www.linkedin.com/learning/certificates/cba700e2e2edf3767c"><img src="assets/certificate-finance.svg" width="100%" alt="International Business and Finance — LinkedIn Learning. View certificate."></a>
+  <a href="https://www.linkedin.com/learning/certificates/28e4c07845a814ec42a1f38b2c879d52f08608cfcbbfe4c9e5637fc13d55534b?u=139528497"><img src="assets/certificate-strengths.svg" width="100%" alt="Discovering Your Strengths — LinkedIn Learning. View certificate."></a>
+</p>
 
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/28-aniketsinha-alt?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=28-aniketsinha-alt&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0c1b28&amp;title_color=61d7cb&amp;icon_color=61d7cb&amp;text_color=e9f5f6" alt="GitHub activity statistics"></a>
+  <img src="assets/activity-motion.svg" width="100%" alt="Learning by doing — decorative animated activity heading">
+  <a href="https://github.com/28-aniketsinha-alt"><img src="https://github-readme-activity-graph.vercel.app/graph?username=28-aniketsinha-alt&amp;bg_color=0c1b28&amp;color=a0b8c3&amp;line=61d7cb&amp;point=e9f5f6&amp;area=true&amp;area_color=61d7cb&amp;hide_border=true&amp;custom_title=Recent%20GitHub%20Activity" width="100%" alt="Recent GitHub contribution activity graph"></a>
 </p>
 
 <p align="center">
